@@ -7,3 +7,14 @@
 - 支持可缩放设置窗口、系统托盘菜单和 Windows DPAPI 加密配置。
 
 安装包中不包含任何用户账号或密码。
+
+## 下载文件
+
+- `CampusNetAutoLogin-Setup-2.0.4.exe`：Windows 安装程序
+- `CampusNetAutoLogin-2.0.4-source.zip`：本版本源码归档
+
+安装包 SHA-256：
+
+```text
+B5542A729354BD01E1AE5D2B658D842755BE510F9805C87BA87AB9966E9FDC31
+```
