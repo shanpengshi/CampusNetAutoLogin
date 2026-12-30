@@ -1,6 +1,7 @@
 # CampusNetAutoLogin
 
 用于北京科技大学（USTB）校园网的 Windows 自动登录工具。
+主要针对有线连接校园网会出现的不定时登录失效问题，保持长期登录。
 
 ![CampusNetAutoLogin 图标](assets/campusnet.png)
 
